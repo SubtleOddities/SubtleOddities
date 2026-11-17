@@ -2,7 +2,7 @@
 
 sorrryyyyy if im ever covering your beautiufl pony.town horses ive got 41 pages worth of blocked users on here LOL
 
-plz read my spacehey for actual fun facts about me
+i love making profiles on websites like strawpage or gunslol even though i dont need them. because it's very fun for me. guns.lol has links to them all. travel across my links to learn fun facts. like an arg. the greatest arg ever theyre saying.
 
 i love reading githubs, in fact, im reading yours RIGHT NOW!
 
